@@ -1,0 +1,25 @@
+name: Check Valencia sources
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: OlegBeers/yerevan
+          ref: 0c1f055ce3767933ee54e85e1511625b989b60a5
+          path: engine
+          persist-credentials: false
+          sparse-checkout: taps
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r engine/requirements.txt
+      - run: python -m playwright install chromium
+      - run: PYTHONPATH=engine python -u check.py
