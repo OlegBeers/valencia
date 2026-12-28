@@ -16,6 +16,7 @@ city:
       meta.description: Крафтовое пиво в барах Валенсии по меню и чекинам Untappd
       sub: Крафтовое пиво в барах Валенсии
       venues.intro: В каких заведениях Валенсии отмечали пиво местных пивоварен за последние 60 дней. Метка «в списке» означает, что мы уже следим за баром.
+      legend.menu: ✅ В меню бара на Untappd
       legend.checkin: 👀 Видели в чекинах Untappd. Наличие в меню не подтверждено.
       legend.star: ⭐ Возможно, впервые в Валенсии
       legend.star.since: ⭐ Возможно, впервые в Валенсии (следим с {dm})
@@ -28,6 +29,7 @@ city:
       meta.description: Craft beer in Valencia from Untappd menus and check-ins
       sub: Craft beer in Valencia’s bars
       venues.intro: Valencia venues with check-ins for local beers in the past 60 days. Listed venues are already tracked.
+      legend.menu: ✅ On the bar’s Untappd menu
       legend.checkin: 👀 Seen in a check-in. Availability unconfirmed.
       legend.star: ⭐ Possibly new to Valencia
       legend.star.since: ⭐ Possibly new to Valencia (tracking since {dm})
