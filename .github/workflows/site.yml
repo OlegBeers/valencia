@@ -1,0 +1,55 @@
+name: Valencia
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 9,17 * * *'
+      timezone: Europe/Madrid
+concurrency:
+  group: valencia
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: OlegBeers/yerevan
+          ref: d068a46ac45794e1def917e3485d52f0072dc0ce
+          path: engine
+          persist-credentials: false
+          sparse-checkout: |
+            taps
+            site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r engine/requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          git config user.name taps-bot
+          git config user.email taps-bot@users.noreply.github.com
+          PYTHONPATH=engine python -m taps run --no-digest
+          python build.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

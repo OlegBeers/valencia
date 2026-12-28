@@ -1,0 +1,34 @@
+{
+ "alerts": {},
+ "announced_manual": [],
+ "beers": {},
+ "brewery_new": {},
+ "corrections_snapshot": null,
+ "digest": {
+  "last_message_id": null,
+  "last_replied": false,
+  "last_sent_at": null,
+  "last_sent_date": null,
+  "last_to_admin": false,
+  "sent_count": 0
+ },
+ "discovery": {
+  "last_report_date": null,
+  "reported": []
+ },
+ "monthly_last": null,
+ "pairs": {},
+ "shop_items": {},
+ "shop_matches": {},
+ "sources": {},
+ "started_at": "2026-12-28T23:42:49+00:00",
+ "telegram_offset": null,
+ "untappd": {
+  "brewery_list_cursor": 0,
+  "last_attempt": null,
+  "pages_date": "2026-12-29",
+  "pages_today": 20,
+  "topup_date": null
+ },
+ "venues": {}
+}

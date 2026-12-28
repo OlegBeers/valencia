@@ -1,0 +1,169 @@
+city:
+  id: valencia
+  timezone: Europe/Madrid
+  country: Spain
+  country_codes: [Spain, ES, España, Espanya]
+  country_suffixes: [Spain, España, Espanya]
+  city_markers: [Valencia, València]
+  currency: {code: EUR, symbol: '€', decimals: 2, pattern: 'EUR|€'}
+  maps_provider: google
+  maps_query_prefix: Valencia, Spain
+  languages: [ru, en, es]
+  telegram_enabled: false
+  i18n:
+    ru:
+      title: Валенсия на кранах
+      meta.description: Крафтовое пиво в барах Валенсии по меню и чекинам Untappd
+      sub: Крафтовое пиво в барах Валенсии
+      venues.intro: В каких заведениях Валенсии отмечали пиво местных пивоварен за последние 60 дней. Метка «в списке» означает, что мы уже следим за баром.
+      legend.checkin: 👀 Видели в чекинах Untappd. Наличие в меню не подтверждено.
+      legend.star: ⭐ Возможно, впервые в Валенсии
+      legend.star.since: ⭐ Возможно, впервые в Валенсии (следим с {dm})
+      flag.star: Возможно, впервые в Валенсии
+      map.open: 'Открыть в Google Картах: {where}'
+      src.untappd: 'Меню и чекины Untappd:'
+      credits: Сайт ведёт Олег. Спасибо Ивану за идею.
+    en:
+      title: Valencia on Tap
+      meta.description: Craft beer in Valencia from Untappd menus and check-ins
+      sub: Craft beer in Valencia’s bars
+      venues.intro: Valencia venues with check-ins for local beers in the past 60 days. Listed venues are already tracked.
+      legend.checkin: 👀 Seen in a check-in. Availability unconfirmed.
+      legend.star: ⭐ Possibly new to Valencia
+      legend.star.since: ⭐ Possibly new to Valencia (tracking since {dm})
+      flag.star: Possibly new to Valencia
+      map.open: 'Open in Google Maps: {where}'
+      src.untappd: 'Untappd menus and check-ins:'
+      credits: Maintained by Oleg. Thanks to Ivan for the idea.
+    es:
+      title: Valencia de grifo
+      meta.description: Cerveza artesana en Valencia según las cartas y los check-ins de Untappd
+      sub: Cerveza artesana en los bares de Valencia
+      venues.intro: Locales de Valencia con registros de cervezas locales en los últimos 60 días. Ya seguimos los bares marcados como «en lista».
+      legend.checkin: 👀 Vista en un check-in. Disponibilidad sin confirmar.
+      src.untappd: 'Cartas y check-ins de Untappd:'
+      credits: Oleg mantiene esta web. Gracias a Iván por la idea.
+  stats_i18n:
+    ru:
+      title: Статистика пива в Валенсии
+      meta.description: Бары и пиво Валенсии по чекинам Untappd
+      sub: Валенсия по чекинам Untappd
+      origin.title: Испанские и зарубежные пивоварни
+      footnote: Учитываем только открытые чекины, которые увидели с {date}. Это часть всех отметок.
+    en:
+      title: Valencia on Tap | Stats
+      meta.description: Valencia bars and beers by Untappd check-ins
+      sub: Valencia in Untappd check-ins
+      origin.title: Spanish and international breweries
+      footnote: Based on a sample of public check-ins seen since {date}.
+    es:
+      title: Valencia de grifo | Estadísticas
+      meta.description: Bares y cervezas de Valencia según los check-ins de Untappd
+      sub: Valencia según los check-ins de Untappd
+      origin.title: Cerveceras españolas y extranjeras
+      footnote: Datos de una muestra de check-ins públicos desde el {date}.
+settings:
+  untappd_daily_pages: 40
+places:
+- id: valhalla-valencia
+  name: Valhalla Valencia
+  kind: bar
+  sources:
+    untappd_menu:
+      slug: valhalla-valencia
+      venue_id: 12473736
+    untappd_checkins:
+      slug: valhalla-valencia
+      venue_id: 12473736
+- id: olhops-craft-beer-house
+  name: Olhöps Craft Beer House
+  kind: bar
+  sources:
+    untappd_menu:
+      slug: olhops-craft-beer-house
+      venue_id: 2486494
+    untappd_checkins:
+      slug: olhops-craft-beer-house
+      venue_id: 2486494
+- id: bukowski-craft-beer-bar
+  name: Bukowski Craft Beer Bar
+  kind: bar
+  sources:
+    untappd_menu:
+      slug: bukowski-craft-beer-bar
+      venue_id: 11235945
+    untappd_checkins:
+      slug: bukowski-craft-beer-bar
+      venue_id: 11235945
+- id: the-market-craft-beer
+  name: The Market Craft Beer
+  kind: bar
+  sources:
+    untappd_menu:
+      slug: the-market-craft-beer
+      venue_id: 1581131
+    untappd_checkins:
+      slug: the-market-craft-beer
+      venue_id: 1581131
+- id: fatalist-craft-beer-bar
+  name: Fatalist Craft Beer Bar
+  kind: bar
+  sources:
+    untappd_menu:
+      slug: fatalist-craft-beer-bar
+      venue_id: 12500904
+    untappd_checkins:
+      slug: fatalist-craft-beer-bar
+      venue_id: 12500904
+- id: tyris-on-tap
+  name: Tyris On Tap
+  kind: bar
+  sources:
+    untappd_checkins:
+      slug: tyris-on-tap
+      venue_id: 2560483
+- id: ruzanuvol
+  name: Ruzanuvol
+  kind: bar
+  sources:
+    untappd_checkins:
+      slug: ruzanuvol
+      venue_id: 502592
+- id: beers-travels
+  name: Beers & Travels
+  kind: bar
+  sources:
+    untappd_checkins:
+      slug: beers-travels
+      venue_id: 5192951
+- id: zeta-bar
+  name: Zeta Bar
+  kind: bar
+  sources:
+    untappd_checkins:
+      slug: zeta-bar
+      venue_id: 13337244
+- id: las-cervezas-del-mercado
+  name: Las Cervezas del Mercado
+  kind: bar
+  sources:
+    untappd_checkins:
+      slug: las-cervezas-del-mercado
+      venue_id: 2509868
+breweries:
+- id: cerveza-tyris
+  name: Cerveza Tyris
+  brewery_id: 27690
+  slug: cerveza-tyris
+- id: zeta-beer
+  name: Zeta Beer
+  brewery_id: 142574
+  slug: zeta-beer
+- id: cosa-nostra-brewing-co
+  name: Cosa Nostra Brewing Co.
+  brewery_id: 441744
+  slug: cosa-nostra-brewing-co
+- id: cervezas-antiga
+  name: Cervezas Antiga
+  brewery_id: 218754
+  slug: cervezas-antiga
