@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: OlegBeers/yerevan
-          ref: 2fdb24349d2fad245e5a4056072228df529f910b
+          ref: 93ebe44138bc669f758ca2fdf8aedbc29b148506
           path: engine
           persist-credentials: false
           sparse-checkout: |
@@ -38,7 +38,7 @@ jobs:
           git config user.email taps-bot@users.noreply.github.com
           PYTHONPATH=engine python -m taps run --no-digest
           python build.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
   deploy:
