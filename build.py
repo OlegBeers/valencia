@@ -9,6 +9,8 @@ import yaml
 
 
 def validate_sources(config, raw_state, generated_at):
+    if "untappd:browser" in raw_state.get("alerts", {}):
+        raise SystemExit("Не запустился браузер для Untappd")
     sources = raw_state["sources"]
     untappd = raw_state.get("untappd", {})
     madrid = ZoneInfo("Europe/Madrid")

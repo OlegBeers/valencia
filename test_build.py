@@ -36,3 +36,8 @@ class TestSources(TestCase):
         for change in [dict(pages_today=39), dict(pages_date="2026-12-28"), dict(last_attempt=None)]:
             with self.assertRaisesRegex(SystemExit, SARB):
                 validate_sources(CONFIG, dict(self.state, untappd=self.state["untappd"] | change), TODAY)
+
+    def test_failed_browser_start_blocks_old_baselines(self):
+        self.state["alerts"] = {"untappd:browser": "failure"}
+        with self.assertRaisesRegex(SystemExit, "браузер"):
+            validate_sources(CONFIG, self.state, TODAY)
