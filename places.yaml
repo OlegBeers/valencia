@@ -13,8 +13,10 @@ city:
   i18n:
     ru:
       title: Валенсия на кранах
-      meta.description: Крафтовое пиво в барах Валенсии по меню и чекинам Untappd
-      sub: Крафтовое пиво в барах Валенсии
+      meta.description: Крафтовое пиво в барах и магазинах Валенсии по меню, чекинам и интернет-каталогам
+      sub: Крафтовое пиво в барах и магазинах Валенсии
+      shop.in: в интернет-магазине
+      legend.shop: 🛒 В наличии в интернет-магазине. Ассортимент в самом магазине может отличаться.
       venues.intro: В каких заведениях Валенсии отмечали пиво местных пивоварен за последние 60 дней. Метка «в списке» означает, что мы уже следим за баром.
       legend.menu: ✅ В меню бара на Untappd
       legend.checkin: 👀 Видели в чекинах Untappd. Наличие в меню не подтверждено.
@@ -26,8 +28,10 @@ city:
       credits: Сайт ведёт Олег. Спасибо Ивану за идею.
     en:
       title: Valencia on Tap
-      meta.description: Craft beer in Valencia from Untappd menus and check-ins
-      sub: Craft beer in Valencia’s bars
+      meta.description: Craft beer in Valencia from menus, check-ins and online shops
+      sub: Craft beer in Valencia’s bars and shops
+      shop.in: online shop
+      legend.shop: 🛒 In stock online. Availability in store may vary.
       venues.intro: Valencia venues with check-ins for local beers in the past 60 days. Listed venues are already tracked.
       legend.menu: ✅ On the bar’s Untappd menu
       legend.checkin: 👀 Seen in a check-in. Availability unconfirmed.
@@ -39,8 +43,10 @@ city:
       credits: Maintained by Oleg. Thanks to Ivan for the idea.
     es:
       title: Valencia de grifo
-      meta.description: Cerveza artesana en Valencia según las cartas y los check-ins de Untappd
-      sub: Cerveza artesana en los bares de Valencia
+      meta.description: Cerveza artesana en Valencia según las cartas, los check-ins y las tiendas online
+      sub: Cerveza artesana en bares y tiendas de Valencia
+      shop.in: tienda online
+      legend.shop: 🛒 Disponible en la tienda online. La disponibilidad en la tienda física puede variar.
       venues.intro: Locales de Valencia con registros de cervezas locales en los últimos 60 días. Ya seguimos los bares marcados como «en lista».
       legend.checkin: 👀 Vista en un check-in. Disponibilidad sin confirmar.
       src.untappd: 'Cartas y check-ins de Untappd:'
@@ -172,6 +178,27 @@ places:
     untappd_checkins:
       slug: las-cervezas-del-mercado
       venue_id: 2509868
+- id: estucerveza
+  name: La Boutique de la Cerveza
+  kind: shop
+  address: "Carrer de Lluís de Santàngel, 5"
+  map_url: "https://www.google.com/maps/search/?api=1&query=La%20Boutique%20de%20la%20Cerveza%2C%20Carrer%20de%20Llu%C3%ADs%20de%20Sant%C3%A0ngel%205%2C%20Valencia%2C%20Spain"
+  sources: {estucerveza: {}}
+- id: cervezasonline
+  name: Las Cervezas del Mercado (CervezasOnline)
+  kind: shop
+  address: "Mercado Central de Valencia"
+  map_url: "https://www.google.com/maps/search/?api=1&query=Mercado%20Central%20de%20Valencia%2C%20Spain"
+  sources: {cervezasonline: {}}
+- id: sarb-supermercado
+  name: Sarb Supermercado
+  kind: shop
+  address: "Carrer del Comte d'Altea, 24"
+  map_url: "https://www.google.com/maps/search/?api=1&query=Sarb%20Supermercado%2C%20Carrer%20del%20Comte%20d%27Altea%2024%2C%20Valencia%2C%20Spain"
+  sources:
+    untappd_checkins:
+      slug: sarb-supermercado
+      venue_id: 11095619
 breweries:
 - id: cerveza-tyris
   name: Cerveza Tyris
