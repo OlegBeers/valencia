@@ -33,7 +33,9 @@ for name, payload in (("index.html", data), ("stats.html", stats)):
             node.string = labels[key]
     page.select_one("meta[name=description]")["content"] = labels["meta.description"]
     if name == "index.html":
-        page.select_one("#footer-sources").clear()
+        sources_node = page.select_one("#footer-sources")
+        sources_node.clear()
+        sources_node.string = "Untappd"
         for selector in ("#footer-matches", "#tab-shops", "#legend-shop"):
             page.select_one(selector)["hidden"] = ""
     (site / name).write_text(str(page))
