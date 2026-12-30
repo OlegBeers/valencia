@@ -16,6 +16,10 @@ city:
       meta.description: Крафтовое пиво в барах и магазинах Валенсии по меню, чекинам и интернет-каталогам
       sub: Крафтовое пиво в барах и магазинах Валенсии
       shop.in: в интернет-магазине
+      updated.lt1h: сайт обновлён менее часа назад
+      updated.hours: сайт обновлён {hours} ч назад
+      updated.days: сайт обновлён {days} назад
+      place.menu: последнее изменение в меню {ago}
       legend.shop: 🛒 В наличии в интернет-магазине. Ассортимент в самом магазине может отличаться.
       venues.intro: В каких заведениях Валенсии отмечали пиво местных пивоварен за последние 60 дней. Метка «в списке» означает, что мы уже следим за баром.
       legend.menu: ✅ В меню бара на Untappd
@@ -31,6 +35,10 @@ city:
       meta.description: Craft beer in Valencia from menus, check-ins and online shops
       sub: Craft beer in Valencia’s bars and shops
       shop.in: online shop
+      updated.lt1h: site updated less than an hour ago
+      updated.hours: site updated {hours} h ago
+      updated.days: site updated {days} ago
+      place.menu: last menu change {ago}
       legend.shop: 🛒 In stock online. Availability in store may vary.
       venues.intro: Valencia venues with check-ins for local beers in the past 60 days. Listed venues are already tracked.
       legend.menu: ✅ On the bar’s Untappd menu
@@ -46,6 +54,10 @@ city:
       meta.description: Cerveza artesana en Valencia según las cartas, los check-ins y las tiendas online
       sub: Cerveza artesana en bares y tiendas de Valencia
       shop.in: tienda online
+      updated.lt1h: sitio actualizado hace menos de una hora
+      updated.hours: sitio actualizado hace {hours} h
+      updated.days: sitio actualizado hace {days}
+      place.menu: último cambio en la carta {ago}
       legend.shop: 🛒 Disponible en la tienda online. La disponibilidad en la tienda física puede variar.
       venues.intro: Locales de Valencia con registros de cervezas locales en los últimos 60 días. Ya seguimos los bares marcados como «en lista».
       legend.checkin: 👀 Vista en un check-in. Disponibilidad sin confirmar.

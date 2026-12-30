@@ -41,3 +41,18 @@ class TestSources(TestCase):
         self.state["alerts"] = {"untappd:browser": "failure"}
         with self.assertRaisesRegex(SystemExit, "браузер"):
             validate_sources(CONFIG, self.state, TODAY)
+
+    def test_rejected_list_is_allowed_only_with_a_dated_and_marked_previous_full_result(self):
+        for key in ("estucerveza:estucerveza", "cervezasonline:cervezasonline", "untappd_menu:valhalla-valencia"):
+            source, _, place = key.partition(":")
+            self.sources[key] = self.ok | dict(last_full=TODAY, fail_streak=1)
+            saved = dict(place_id=place, source=source, checked_at=TODAY, check_failed=True)
+            validate_sources(CONFIG, self.state, TODAY, [saved])
+            for bad in [[], [saved, saved | dict(check_failed=False)], [saved | dict(checked_at=None)],
+                        [saved | dict(place_id="elsewhere")], [saved | dict(source="other")]]:
+                with self.assertRaisesRegex(SystemExit, key):
+                    validate_sources(CONFIG, self.state, TODAY, bad)
+            self.sources[key] = self.ok | dict(last_full=None, fail_streak=1)
+            with self.assertRaisesRegex(SystemExit, key):
+                validate_sources(CONFIG, self.state, TODAY, [saved])
+            self.sources[key] = self.ok

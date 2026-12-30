@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 import yaml
 
 
-def validate_sources(config, raw_state, generated_at):
+def validate_sources(config, raw_state, generated_at, rows=()):
     if "untappd:browser" in raw_state.get("alerts", {}):
         raise SystemExit("Не запустился браузер для Untappd")
     sources = raw_state["sources"]
@@ -30,8 +30,21 @@ def validate_sources(config, raw_state, generated_at):
     required.update(f"untappd_brewery:{b['brewery_id']}" for b in config["breweries"])
     if defer_sarb and "untappd_checkins:sarb-supermercado" not in sources:
         required.discard("untappd_checkins:sarb-supermercado")
-    failed = sorted(k for k in required if not sources.get(k, {}).get("baseline_done")
-                    or sources[k].get("fail_streak") != 0 or not sources[k].get("last_ok"))
+    failed = []
+    for key in sorted(required):
+        rec = sources.get(key, {})
+        if rec.get("baseline_done") and rec.get("last_ok"):
+            if rec.get("fail_streak") == 0:
+                continue
+            # A rejected catalogue must neither overwrite the last complete one nor freeze other places.
+            source, _, place = key.partition(":")
+            if (source in {"estucerveza", "cervezasonline", "untappd_menu"}
+                    and (rec.get("fail_streak") or 0) > 0 and rec.get("last_full") == rec["last_ok"]):
+                saved = [r for r in rows if r.get("place_id") == place and r.get("source") == source]
+                if saved and all(r.get("check_failed") and r.get("checked_at") == rec["last_ok"] for r in saved):
+                    print(f"::warning::Последняя полная проверка {key} {rec['last_ok']}")
+                    continue
+        failed.append(key)
     if failed:
         raise SystemExit(f"Нет успешной проверки для {failed}")
 
@@ -44,7 +57,7 @@ def main():
         raise SystemExit("Пустая выдача или статистика от другого запуска")
     config = yaml.safe_load(Path("places.yaml").read_text())
     raw_state = json.loads(Path("state.json").read_text())
-    validate_sources(config, raw_state, data["generated_at"])
+    validate_sources(config, raw_state, data["generated_at"], data["rows"])
     if not any(p["last_ok"] and not p["failing"] for p in data["places"]):
         raise SystemExit("Нет успешно проверенных мест")
     for name, payload in (("index.html", data), ("stats.html", stats)):
