@@ -193,8 +193,8 @@ places:
 - id: sarb-supermercado
   name: Sarb Supermercado
   kind: shop
-  address: "Carrer del Comte d'Altea, 24"
-  map_url: "https://www.google.com/maps/search/?api=1&query=Sarb%20Supermercado%2C%20Carrer%20del%20Comte%20d%27Altea%2024%2C%20Valencia%2C%20Spain"
+  address: "Carrer de Cuba, 27"
+  map_url: "https://www.google.com/maps/search/?api=1&query=Sarb%20Supermercado%2C%20Carrer%20de%20Cuba%2027%2C%20Valencia%2C%20Spain"
   sources:
     untappd_checkins:
       slug: sarb-supermercado
