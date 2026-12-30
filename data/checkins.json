@@ -1,3 +1,6 @@
+{"beer_id": 148632, "brewery": "Cervecería Bavaria", "id": 1595799503, "rating": 3.25, "time": "2026-08-21T21:49:05+00:00", "username": "andy_hol", "venue_id": 11095619}
+{"beer_id": 6135, "brewery": "Mahou-San Miguel", "id": 1596653429, "rating": 3.0, "time": "2026-08-24T21:31:54+00:00", "username": "andy_hol", "venue_id": 11095619}
+{"beer_id": 72160, "brewery": "Amstel Bier", "id": 1611365722, "rating": 3.0, "time": "2026-10-26T18:52:42+00:00", "username": "Smokeydream", "venue_id": 11095619}
 {"beer_id": 3648246, "brewery": "Cosa Nostra Brewing Co.", "id": 1619752098, "rating": 3.75, "time": "2026-12-05T19:38:47+00:00", "username": "dualneipa", "venue_id": 11235945}
 {"beer_id": 3648246, "brewery": "Cosa Nostra Brewing Co.", "id": 1619833664, "rating": 3.5, "time": "2026-12-05T21:45:20+00:00", "username": "it0nyl", "venue_id": 11235945}
 {"beer_id": 3648246, "brewery": "Cosa Nostra Brewing Co.", "id": 1619834907, "rating": 3.25, "time": "2026-12-05T21:47:37+00:00", "username": "4elovekpozitiv", "venue_id": 11235945}
@@ -52,3 +55,9 @@
 {"beer_id": 1010101, "brewery": "Birrificio Italiano", "id": 1625057070, "rating": 3.25, "time": "2026-12-27T20:31:52+00:00", "username": "b33r_pol1ce", "venue_id": 502592}
 {"beer_id": 35198, "brewery": "Birrificio Lambrate", "id": 1625285464, "rating": 3.5, "time": "2026-12-28T20:03:39+00:00", "username": "Alejikos", "venue_id": 502592}
 {"beer_id": 137107, "brewery": "Birrificio Lambrate", "id": 1625303710, "rating": 3.75, "time": "2026-12-28T20:54:29+00:00", "username": "Alejikos", "venue_id": 502592}
+{"beer_id": 6632073, "brewery": "Sáez & Son", "id": 1625409478, "rating": 3.0, "time": "2026-12-29T12:16:01+00:00", "username": "robin_de_roeve_1426", "venue_id": 5192951}
+{"beer_id": 7736492, "brewery": "Cerveza Tyris", "id": 1625463723, "rating": 3.75, "time": "2026-12-29T17:31:04+00:00", "username": "Gargosax", "venue_id": 2560483}
+{"beer_id": 2520801, "brewery": "Cerveza Tyris", "id": 1625464007, "rating": 3.5, "time": "2026-12-29T17:31:54+00:00", "username": "Gargosax", "venue_id": 2560483}
+{"beer_id": 1037778, "brewery": "Cerveza Tyris", "id": 1625476132, "rating": 4.0, "time": "2026-12-29T18:08:26+00:00", "username": "Gargosax", "venue_id": 2560483}
+{"beer_id": 2872266, "brewery": "Cerveza Tyris", "id": 1625477288, "rating": 3.5, "time": "2026-12-29T18:11:59+00:00", "username": "Gargosax", "venue_id": 2560483}
+{"beer_id": 6218556, "brewery": "Zeta Beer", "id": 1625478552, "rating": 4.0, "time": "2026-12-29T18:15:36+00:00", "username": "MaksZakharev", "venue_id": 13337244}
