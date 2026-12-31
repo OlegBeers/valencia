@@ -7,6 +7,8 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 import yaml
 
+from catalog import enrich_catalog
+
 
 def validate_sources(config, raw_state, generated_at, rows=()):
     if "untappd:browser" in raw_state.get("alerts", {}):
@@ -88,6 +90,8 @@ def main():
                 for selector in ("#footer-matches", "#tab-shops", "#legend-shop"):
                     page.select_one(selector)["hidden"] = ""
         (site / name).write_text(str(page))
+    enrich_catalog(data["rows"])
+    (site / "data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("Мест:", len(data["places"]), "позиций:", len(data["rows"]), "обновлено:", data["generated_at"])
 
 
