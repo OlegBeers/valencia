@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: OlegBeers/yerevan
-          ref: 8c2df22d489ec2e444610808089cc3323b60a980
+          ref: 957e29bd80812b65eb44605bfa3aa87cd58d2b2e
           path: engine
           persist-credentials: false
           sparse-checkout: |
